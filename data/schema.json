@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atreya.ai/schemas/diab_triage.json",
+  "title": "Diabetes Questionnaire",
+  "type": "object",
+  "properties": {
+    "thirst_freq": { "enum": ["normal", "occasional", "constant"] },
+    "urination_freq": { "enum": ["normal", "inc", "frequent"] },
+    "urine_quality": { "enum": ["clear", "cloudy", "sticky"] },
+    "appetite": { "enum": ["normal", "inc_no_sweets", "inc_sweets"] },
+    "weight_trend": { "enum": ["loss", "stable_gain", "rapid_loss"] },
+    "skin_infections": { "enum": ["none", "occasional", "frequent"] },
+    "neuropathy": { "enum": ["none", "occasional", "frequent"] },
+    "vision": { "enum": ["clear", "occasional_blur", "frequent_blur"] },
+    "energy": { "enum": ["steady", "post_meal_fatigue", "constant_fatigue"] },
+    "pulse_temp": { "enum": ["balanced", "warm", "cool_irregular"] },
+    "exercise": { "enum": ["daily", "2_3_week", "rare_never"] },
+    "sleep_hours": { "enum": ["lt5", "5_7", "7_9"] },
+    "insomnia": { "enum": ["never", "occasionally", "frequently"] },
+    "diet_type": { "enum": ["balanced", "carb_processed", "protein_heavy"] },
+    "sweets_freq": { "enum": ["rare", "occasional", "frequent"] },
+    "post_meal_feel": { "enum": ["energized", "sluggish", "heavy"] },
+    "reflux": { "enum": ["never", "occasionally", "frequently"] },
+    "late_night_meals": { "enum": ["never", "occasionally", "frequently"] },
+    "stress": { "enum": ["low", "moderate", "high"] },
+    "emotions": {
+      "type": "array",
+      "items": { "enum": ["anxiety", "depression", "irritability", "mood_swings"] },
+      "uniqueItems": true
+    },
+    "stress_relief": { "enum": ["regular", "occasional", "never"] },
+    "family_history": { "enum": ["none", "extended", "immediate"] },
+    "ayur_temp": { "enum": ["vata_cold", "pitta_warm", "kapha_balanced"] },
+    "routine": { "enum": ["very_consistent", "somewhat", "irregular"] },
+    
+    "tired_frequently": { "enum": ["yes", "no"] },
+    "nervous_anxious": { "enum": ["yes", "no"] },
+    "leg_foot_pain": { "enum": ["yes", "no"] },
+    "burning_feet": { "enum": ["yes", "no"] },
+    "preference_sweets": { "enum": ["yes", "no"] },
+    "restlessness": { "enum": ["yes", "no"] },
+    "easy_exhaustion": { "enum": ["yes", "no"] },
+    "slow_healing_wounds": { "enum": ["yes", "no"] },
+    "urination_symptom": { "enum": ["none", "burning", "itching", "pain"] },
+
+    "label": { "type": "integer", "minimum": 0, "maximum": 1 }
+  },
+  "additionalProperties": false
+}

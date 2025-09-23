@@ -1,0 +1,8 @@
+{
+  "AUROC": 0.7615076032279281,
+  "AUPRC": 0.8499734183422492,
+  "Brier": 0.18268337923351008,
+  "Sensitivity_at_high": 0.874620060790273,
+  "Specificity_at_high": 0.42105263157894673,
+  "use_calibration": true
+}

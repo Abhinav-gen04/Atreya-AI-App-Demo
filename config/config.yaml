@@ -1,0 +1,29 @@
+model:
+  algorithm: "logreg"   # or "lgbm"
+  class_weight: "balanced"
+  max_iter: 2000
+  l1_ratio: 0.5
+  C: 1.0
+calibration:
+  enabled: true
+  method: "isotonic"    # or "sigmoid" (Platt)
+  cv: 5
+thresholds:
+  high: 0.50
+  moderate: 0.25
+paths:
+  data: "data/responses.jsonl"
+  artifacts_dir: "models/"
+  reports_dir: "reports/"
+explainability:
+  shap_top_k: 3
+  background_size: 256
+service:
+  host: "0.0.0.0"
+  port: 8000
+  workers: 1
+  reload: false
+random_state: 42
+version:
+  model_version: "triage_v2"
+  policy_version: "recommend_v2" 
